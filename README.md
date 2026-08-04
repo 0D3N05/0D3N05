@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**0D3N05/0D3N05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3><code>torvalds@github ~ $ whoami</code></h3>
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td width="42%" valign="top"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/portrait?username=torvalds&theme=aurora&style=terminal&mode=light" />
+  <img src="https://www.gitskins.com/api/section/portrait?username=torvalds&theme=aurora&style=terminal&mode=dark" width="100%" alt="torvalds portrait" />
+</picture></td>
+<td width="58%" valign="top"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=torvalds&theme=aurora&style=terminal&label=Linus+Torvalds&mode=light" />
+  <img src="https://www.gitskins.com/api/section/wordmark?username=torvalds&theme=aurora&style=terminal&label=Linus+Torvalds&mode=dark" width="100%" alt="torvalds wordmark" />
+</picture></td>
+</tr>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p><b>Backend or systems engineer</b></p>
+
+<p><a href="https://github.com/torvalds">GitHub</a></p>
+
+</div>
+
+<div align="center">
+
+<h3><code>torvalds@github ~ $ ./contributions.sh</code></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=torvalds&theme=aurora&style=terminal&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=torvalds&theme=aurora&style=terminal&mode=dark" width="100%" alt="torvalds heatmap" />
+</picture>
+
+</div>
+
+<p align="center"><sub>Linus Torvalds · Profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
